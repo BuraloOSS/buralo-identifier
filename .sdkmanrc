@@ -2,6 +2,6 @@
 # Add key=value pairs of SDKs to use below
 java=25.0.5.1+2-tem
 maven=3.10.3
-springboot=4.2.0
+springboot=4.2.1
 micronaut=5.2.9
 quarkus=4.0.2.1
