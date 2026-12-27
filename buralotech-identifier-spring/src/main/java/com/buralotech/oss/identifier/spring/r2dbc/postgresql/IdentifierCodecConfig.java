@@ -17,21 +17,14 @@
 package com.buralotech.oss.identifier.spring.r2dbc.postgresql;
 
 import com.buralotech.oss.identifier.api.IdentifierService;
-import com.buralotech.oss.identifier.spring.IdentifierConfigProperties;
-import com.buralotech.oss.identifier.spring.IdentifierConverter;
-import com.buralotech.oss.identifier.spring.IdentifierJacksonModule;
-import com.buralotech.oss.identifier.uuid.UUIDIdentifierService;
 import io.r2dbc.postgresql.extension.CodecRegistrar;
 import io.r2dbc.spi.Option;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
-import org.springframework.boot.context.properties.EnableConfigurationProperties;
-import org.springframework.boot.jackson.autoconfigure.JsonMapperBuilderCustomizer;
 import org.springframework.boot.r2dbc.autoconfigure.ConnectionFactoryOptionsBuilderCustomizer;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import reactor.core.publisher.Mono;
-import tools.jackson.databind.ObjectMapper;
 
 import java.util.List;
 
