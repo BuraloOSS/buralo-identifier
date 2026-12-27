@@ -133,8 +133,7 @@ class IdentifierJacksonTest {
     @ParameterizedTest
     @MethodSource
     void writeValues(@SkipInject final Object input,
-                     @SkipInject final String expected)
-            throws IOException {
+                     @SkipInject final String expected) {
         assertThat(objectMapper.writeValueAsString(input)).isEqualTo(expected);
     }
 
