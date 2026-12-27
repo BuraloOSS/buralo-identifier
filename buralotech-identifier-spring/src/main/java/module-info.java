@@ -14,6 +14,7 @@ module buralotech.identifier.spring {
     requires static r2dbc.postgresql;
     requires static reactor.core;
     requires static spring.boot.r2dbc;
+    requires spring.web;
     exports com.buralotech.oss.identifier.spring;
     exports com.buralotech.oss.identifier.spring.r2dbc.postgresql;
     opens com.buralotech.oss.identifier.spring to spring.core;
