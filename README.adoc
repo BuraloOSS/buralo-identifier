@@ -1,5 +1,5 @@
 = Búraló Technologies Identifier
-:version: 3.3.1
+:version: 3.4.0
 :icons: font
 
 == Overview
@@ -86,6 +86,8 @@ buralotech.identifier.generator=v6
 buralotech.identifier.generator=v4
 ----
 
+* Identifiers can be b
+
 == Generating identifiers
 
 * Generate an identifier:
@@ -126,6 +128,8 @@ var id = identifierService.fromBinary(bytes);
 ----
 
 * To convert a `String` passed via request URI or payload you can use the `identifierService.fromText(String)` method.
+
+* Since 3.4.0 - `ETags` passed in `If-Match` and `If-None-Match` headers can be bound via the `@RequestHeader` annotation. If you expect a single `ETag` bind to `Identifier` and use `List<Identifier>` if multiple `ETags` are expected.
 
 == Working with timestamps
 
